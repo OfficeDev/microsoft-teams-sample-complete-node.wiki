@@ -29,8 +29,7 @@ Open microsoft-teams-bot-template with VSCode
 In VSCode go to the debug tab on the left side (looks like a bug) and click the play button  
 
 Once the code is running you can now connect and chat with the bot using the emulator  
-* connect to the default "http://localhost:3978/api/messages" leaving "Microsoft App ID" and   
-* "Microsoft App Password" blank
+* connect to the default "http://localhost:3978/api/messages" leaving "Microsoft App ID" and "Microsoft App Password" blank
 
 **We realize this is very lacking in regards to documentation - more will be coming shortly**
 
