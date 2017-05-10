@@ -1,6 +1,7 @@
 ### **Steps to get started running in the bot emulator**
 
 Get VSCode:
+
     https://code.visualstudio.com/
     NOTE: When installing, setting "open with" for the file and directory contexts can be helpful
 
