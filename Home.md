@@ -1,4 +1,4 @@
-**### Steps to get started running in the bot emulator**
+### **Steps to get started running in the bot emulator**
 
 Get VSCode:
     https://code.visualstudio.com/
