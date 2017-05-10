@@ -31,7 +31,9 @@ In VSCode go to the debug tab on the left side (looks like a bug) and click the 
 Once the code is running you can now connect and chat with the bot using the emulator  
 * connect to the default "http://localhost:3978/api/messages" leaving "Microsoft App ID" and "Microsoft App Password" blank
 
-**We realize this is very lacking in regards to documentation - more will be coming shortly**
+### **We apologize and realize this is very lacking in regards to documentation - more will be coming shortly**
+* Notice that an easy way to create a new dialog is to simply copy one that is in src/dialogs, change it accordingly, and then instantiate it with the others in the RootDialog.ts
+* Also note that breakpoints made in VSCode in the typescript files function correctly
 
-NOTE: install ngrok for working with Teams easily with a locally running bot:  
+NOTE: install ngrok to get Teams to easily work with a locally running bot:  
 * https://ngrok.com/
