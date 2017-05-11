@@ -19,7 +19,7 @@ Install Git for windows:
 * https://git-for-windows.github.io/
 
 Clone this repo:  
-* git clone https://github.com/OfficeDev/microsoft-teams-bot-template.git  
+* git clone https://github.com/OfficeDev/microsoft-teams-template-bot.git  
 
 Get the npm modules - in the microsoft-teams-bot-template directory run:  
 * npm install
